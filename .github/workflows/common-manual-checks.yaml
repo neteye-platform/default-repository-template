@@ -15,7 +15,7 @@ permissions: write-all
 
 jobs:
   common-manual-checks:
-    uses: neteye-platform/repo-commons/.github/workflows/common-manual-checks.yaml@d082f67f4dbafda0db74b64c63fc7bfb34af6cd7 # main
+    uses: neteye-platform/repo-commons/.github/workflows/common-manual-checks.yaml@d596820b7af206a2f7c382c7d70cfdd724d00e53 # main
     secrets: inherit
     with:
       jobs_to_run: ${{ inputs.jobs_to_run }}
